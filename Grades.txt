@@ -1,3 +1,8 @@
 Assignment 1: 2.5/3.5
 
 - Part 2.2-6: Missing answers.
+
+Assignment 2: 2/3
+
+- Fixed base cannot support such kitchen model. Robot needs to move
+- No modularity found. Where are the xacro submodules?
