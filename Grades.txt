@@ -6,3 +6,8 @@ Assignment 2: 2/3
 
 - Fixed base cannot support such kitchen model. Robot needs to move
 - No modularity found. Where are the xacro submodules?
+
+Assignment 3: 1.9/3
+
+- Answers to E4,5,11,12 not found!
+- Answer to E6 only partial. How to validate the accuracy of (symbolic) inference engines performing physical reasoning?
