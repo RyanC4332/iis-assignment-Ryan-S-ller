@@ -11,3 +11,4 @@ Assignment 3: 1.9/3
 
 - Answers to E4,5,11,12 not found!
 - Answer to E6 only partial. How to validate the accuracy of (symbolic) inference engines performing physical reasoning?
+- Warnings: SDT Vs Logic is only of practical matter. Logic can support subsymbolic computation.
